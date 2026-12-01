@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-01T14:49:34Z",
+  "items": [
+    {
+      "id": "shenshen",
+      "kind": "character_pack",
+      "name": "咲恋 · 完整素材包",
+      "version": "1",
+      "summary": "完整高清与标准动画合集（含全套日常、余额与拖动动作）。",
+      "released_at": "2026-12-01T14:49:33Z",
+      "files": [
+        {
+          "filename": "shenshen-1.zip",
+          "size": 132036744,
+          "sha256": "c6d17c49e57cdc372d99dbd0f0289f25350382471118e30135c03b4f851305ef",
+          "urls": [
+            "https://github.com/MerZlin/Animations/releases/download/packs-v1/shenshen-1.zip"
+          ],
+          "parts": [
+            {
+              "filename": "shenshen-1.zip.001",
+              "size": 18874368,
+              "sha256": "502f1fc0addf02c73d2540db0004df551abe7c8ff087eb71c4be7a925204af5e",
+              "urls": [
+                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.001",
+                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.001"
+              ]
+            },
+            {
+              "filename": "shenshen-1.zip.002",
+              "size": 18874368,
+              "sha256": "8b6bd0117fb90519b99db33b3a36933149d03d04bf878485f2128862c118cec5",
+              "urls": [
+                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.002",
+                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.002"
+              ]
+            },
+            {
+              "filename": "shenshen-1.zip.003",
+              "size": 18874368,
+              "sha256": "89ecdadf2250e0bbd5ed71662aa9a60dbb944fbed66536a99ab4208735b3db8a",
+              "urls": [
+                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.003",
+                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.003"
+              ]
+            },
+            {
+              "filename": "shenshen-1.zip.004",
+              "size": 18874368,
+              "sha256": "5b16d57c82c4c67b70c6f164de1945ce0a3c2e7b715d75b3b9a19c8b7ca13c29",
+              "urls": [
+                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.004",
+                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.004"
+              ]
+            },
+            {
+              "filename": "shenshen-1.zip.005",
+              "size": 18874368,
+              "sha256": "50b6a52a91b83d35309e0adf723ec421d4ae6a4a74ed5774042cd57bf79fb1c6",
+              "urls": [
+                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.005",
+                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.005"
+              ]
+            },
+            {
+              "filename": "shenshen-1.zip.006",
+              "size": 18874368,
+              "sha256": "096c420bd233ccb1fd94d0c7462c1a0f41eb0875d96706174d04a8464dc2c767",
+              "urls": [
+                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.006",
+                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.006"
+              ]
+            },
+            {
+              "filename": "shenshen-1.zip.007",
+              "size": 18790536,
+              "sha256": "d6b191787515d9136c7cc960b02ecef367a6fcbe67119d8b9c26d850f9b3872f",
+              "urls": [
+                "https://fastly.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.007",
+                "https://gcore.jsdelivr.net/gh/MerZlin/Animations@packs-files-v1/packs/shenshen-1.zip.007"
+              ]
+            }
+          ],
+          "prefer_parts": false
+        }
+      ],
+      "tags": [
+        "角色素材",
+        "官方"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1",
+        "quark": "https://pan.quark.cn/s/68fc681ae486"
+      },
+      "meta": {
+        "character": "shenshen"
+      }
+    },
+    {
+      "id": "shenshen-test",
+      "kind": "character_pack",
+      "name": "咲恋 · 测试变体（DLC 测试版）",
+      "version": "1.0.0",
+      "summary": "轻量测试角色包（约 1.9 MB），用于实机验证在线更新与一键导入链路。",
+      "released_at": "2026-12-01T14:49:33Z",
+      "files": [
+        {
+          "filename": "shenshen-test-1.0.0.zip",
+          "size": 1931897,
+          "sha256": "8c78037c16817dd1deb52fcdbe4ba2c78099e5c9b5ecf40c419b7a7a531039b0",
+          "urls": [
+            "https://github.com/MerZlin/Animations/releases/download/packs-v1/shenshen-test-1.0.0.zip"
+          ]
+        }
+      ],
+      "tags": [
+        "角色素材",
+        "测试版"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1"
+      },
+      "meta": {
+        "character": "shenshen-test"
+      }
+    },
+    {
+      "id": "fun.divination",
+      "kind": "feature_mod",
+      "name": "每日抽签（功能扩展）",
+      "version": "1.1.0",
+      "summary": "官方示例功能扩展：右键随机抽取每日运势签并播报。",
+      "released_at": "2026-12-01T14:49:33Z",
+      "files": [
+        {
+          "filename": "fun.divination-1.0.0.zip",
+          "size": 19169,
+          "sha256": "33eba72eed3a7942947dcc5214962f54424e3b1cd5307f4faeeff1a91e532f49",
+          "urls": [
+            "https://github.com/MerZlin/Animations/releases/download/packs-v1/fun.divination-1.0.0.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.2.0",
+      "tags": [
+        "功能扩展",
+        "测试版"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1"
+      },
+      "meta": {
+        "mod_id": "fun.divination"
+      }
+    },
+    {
+      "id": "demo-dlc",
+      "kind": "standalone_dlc",
+      "name": "官方 DLC 演示包（测试版）",
+      "version": "1.0.0",
+      "summary": "轻量独立 DLC 样例（验证热下载、受管目录隔离与更新保留 config.json）。",
+      "released_at": "2026-12-01T14:49:34Z",
+      "files": [
+        {
+          "filename": "demo-dlc-1.0.0.zip",
+          "size": 317,
+          "sha256": "056056d6faa0e76c2487ae0474cf7bb949630755624cc00c56f0c8bdcf04ecbe",
+          "urls": [
+            "https://github.com/MerZlin/Animations/releases/download/packs-v1/demo-dlc-1.0.0.zip"
+          ]
+        }
+      ],
+      "tags": [
+        "小游戏与工具",
+        "测试版"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/Animations/releases/tag/packs-v1"
+      },
+      "meta": {
+        "preserve_paths": [
+          "config.json"
+        ]
+      }
+    },
+    {
+      "id": "llama-cpp-win-cpu",
+      "kind": "local_llm_runtime",
+      "name": "llama.cpp 推理运行时（Windows CPU）",
+      "version": "b12397",
+      "summary": "ggml-org 官方预编译 Windows x64 CPU 推理服务端，首次用本地模型前下载一次即可。",
+      "released_at": "2026-12-01T14:49:34Z",
+      "files": [
+        {
+          "filename": "llama-b12397-bin-win-cpu-x64.zip",
+          "size": 25127043,
+          "sha256": "dcac7cf226b9b19fb0708232eebb11f0e3ce464f86cacae61d66cf8d9d26113f",
+          "urls": [
+            "https://github.com/ggml-org/llama.cpp/releases/download/b12397/llama-b12397-bin-win-cpu-x64.zip"
+          ]
+        }
+      ],
+      "platforms": [
+        "win32"
+      ],
+      "tags": [
+        "本地模型",
+        "运行时"
+      ],
+      "links": {
+        "github": "https://github.com/ggml-org/llama.cpp/releases/tag/b12397"
+      },
+      "meta": {
+        "binary": "llama-server.exe"
+      }
+    },
+    {
+      "id": "gemma-4-e4b-iq3",
+      "kind": "local_llm_model",
+      "name": "Gemma 4 E4B Instruct（UD-IQ3_XXS 轻量对话）",
+      "version": "1.0.0",
+      "summary": "约 3.46 GiB，经实机验证可直接在桌面端流畅流式对话；也支持直接绑定本机同名 .gguf。",
+      "released_at": "2026-12-01T14:49:34Z",
+      "files": [
+        {
+          "filename": "gemma-4-E4B-it-UD-IQ3_XXS.gguf",
+          "size": 3717115008,
+          "sha256": "dd0b5b2f3ba8b4cbeb35154484fc67729183c8f24f53e43319d806ec9fffc6a7",
+          "urls": [
+            "https://hf-mirror.com/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-UD-IQ3_XXS.gguf",
+            "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-UD-IQ3_XXS.gguf"
+          ]
+        }
+      ],
+      "tags": [
+        "本地模型",
+        "GGUF"
+      ],
+      "links": {
+        "github": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF"
+      },
+      "meta": {
+        "entry_file": "gemma-4-E4B-it-UD-IQ3_XXS.gguf",
+        "alias": "gemma-4-e4b",
+        "ram_gb_min": 6,
+        "context_size": 8192,
+        "reasoning_off": true
+      }
+    }
+  ]
+}
